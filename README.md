@@ -56,3 +56,14 @@ Une question ou un problème : ouvrez une [issue](../../issues) ou écrivez à n
 Kazoza is a personal wallet for Android: track spending, income and debts, follow budgets and savings goals, and see where your money goes. Built for Burundi (FBu), works with other currencies. Available in English, French, Swahili, Spanish and Portuguese.
 
 Your data stays on your phone, no account needed. **[Download the latest APK](../../releases/latest)** — Android 8 or later.
+
+### Screenshots (English)
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="screenshots/en/01-home.png" width="240" alt="Home"> | <img src="screenshots/en/03-reports-trend.png" width="240" alt="Reports: yearly trend"> | <img src="screenshots/en/04-reports-categories.png" width="240" alt="Reports: spending by category"> |
+| Home | Reports: trend | Reports: categories |
+| <img src="screenshots/en/05-debts-by-person.png" width="240" alt="Debts by person"> | <img src="screenshots/en/06-budgets.png" width="240" alt="Budgets"> | <img src="screenshots/en/07-goals.png" width="240" alt="Savings goals"> |
+| Debts by person | Budgets | Savings goals |
+| <img src="screenshots/en/02-transactions.png" width="240" alt="Transactions"> | <img src="screenshots/en/08-currencies.png" width="240" alt="Currencies and rates"> | <img src="screenshots/en/09-accounts.png" width="240" alt="Accounts"> |
+| Transactions | Currencies & rates | Accounts |
