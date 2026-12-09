@@ -1,0 +1,45 @@
+# Kazoza
+
+Kazoza est un portefeuille personnel pour Android : notez vos dépenses, vos revenus et vos dettes, suivez vos budgets et vos objectifs d'épargne, et voyez où part votre argent. Pensé pour le Burundi (FBu), utilisable avec d'autres monnaies.
+
+**[Télécharger la dernière version (APK)](../../releases/latest)**
+
+## Ce que fait l'app
+
+- Dépenses, revenus et transferts entre comptes (espèces, mobile money, banque)
+- Dettes et créances regroupées par personne, avec rappels d'échéance
+- Budgets, objectifs d'épargne, rapports par jour, semaine, mois et année
+- Espaces séparés : votre argent et celui d'un groupe
+- Taux de change du marché et officiels (BRB)
+- Lecture des factures par photo (optionnelle, avec votre propre clé IA)
+- Code PIN et empreinte, blocage des captures d'écran
+- Sauvegarde et export CSV
+- En français, anglais, swahili, espagnol et portugais
+
+Vos données restent sur votre téléphone. Aucun compte n'est demandé. [Politique de confidentialité](https://nininahazwe04.github.io/kazoza-privacy/)
+
+## Installer
+
+1. Téléchargez `Kazoza-1.0.0.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
+2. Ouvrez le fichier. Android demande d'autoriser l'installation depuis votre navigateur ou votre gestionnaire de fichiers : acceptez pour cette source.
+3. Installez, puis ouvrez Kazoza.
+
+Android 8 ou plus récent.
+
+Pour vérifier le fichier, son empreinte SHA-256 est indiquée dans les notes de chaque version.
+
+## Soutenir le projet
+
+Kazoza est gratuit. Si l'app vous aide, vous pouvez offrir un café depuis l'écran À propos.
+
+## Contact
+
+Une question ou un problème : ouvrez une [issue](../../issues) ou écrivez à nininahazwed001@gmail.com.
+
+---
+
+# Kazoza (English)
+
+Kazoza is a personal wallet for Android: track spending, income and debts, follow budgets and savings goals, and see where your money goes. Built for Burundi (FBu), works with other currencies. Available in English, French, Swahili, Spanish and Portuguese.
+
+Your data stays on your phone, no account needed. **[Download the latest APK](../../releases/latest)** — Android 8 or later.
