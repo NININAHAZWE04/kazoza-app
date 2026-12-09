@@ -4,6 +4,19 @@ Kazoza est un portefeuille personnel pour Android : notez vos dépenses, vos rev
 
 **[Télécharger la dernière version (APK)](../../releases/latest)**
 
+## Aperçu
+
+Captures réalisées avec des données d'exemple.
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="screenshots/01-accueil.png" width="240" alt="Accueil"> | <img src="screenshots/03-rapports-evolution.png" width="240" alt="Rapports : évolution sur l'année"> | <img src="screenshots/04-rapports-categories.png" width="240" alt="Rapports : dépenses par catégorie"> |
+| Accueil | Rapports : évolution | Rapports : catégories |
+| <img src="screenshots/05-dettes-par-personne.png" width="240" alt="Dettes par personne"> | <img src="screenshots/06-budgets.png" width="240" alt="Budgets"> | <img src="screenshots/07-objectifs.png" width="240" alt="Objectifs d'épargne"> |
+| Dettes par personne | Budgets | Objectifs d'épargne |
+| <img src="screenshots/02-operations.png" width="240" alt="Opérations"> | <img src="screenshots/08-devises-taux.png" width="240" alt="Devises et taux"> | <img src="screenshots/09-comptes.png" width="240" alt="Comptes"> |
+| Opérations | Devises et taux | Comptes |
+
 ## Ce que fait l'app
 
 - Dépenses, revenus et transferts entre comptes (espèces, mobile money, banque)
