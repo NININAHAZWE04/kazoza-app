@@ -25,6 +25,7 @@ Captures réalisées avec des données d'exemple.
 - Espaces séparés : votre argent et celui d'un groupe
 - Taux de change du marché et officiels (BRB)
 - Lecture des factures par photo (optionnelle, avec votre propre clé IA)
+- Visite guidée au premier lancement, relançable depuis À propos
 - Code PIN et empreinte, blocage des captures d'écran
 - Sauvegarde et export CSV
 - En français, anglais, swahili, espagnol et portugais
@@ -33,7 +34,7 @@ Vos données restent sur votre téléphone. Aucun compte n'est demandé. [Politi
 
 ## Installer
 
-1. Téléchargez `Kazoza-1.0.1.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
+1. Téléchargez `Kazoza-1.0.2.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
 2. Ouvrez le fichier. Android demande d'autoriser l'installation depuis votre navigateur ou votre gestionnaire de fichiers : acceptez pour cette source.
 3. Installez, puis ouvrez Kazoza.
 
