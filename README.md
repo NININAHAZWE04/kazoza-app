@@ -34,7 +34,7 @@ Vos données restent sur votre téléphone. Aucun compte n'est demandé. [Politi
 
 ## Installer
 
-1. Téléchargez `Kazoza-1.0.2.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
+1. Téléchargez `Kazoza-1.0.3.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
 2. Ouvrez le fichier. Android demande d'autoriser l'installation depuis votre navigateur ou votre gestionnaire de fichiers : acceptez pour cette source.
 3. Installez, puis ouvrez Kazoza.
 
