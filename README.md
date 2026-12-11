@@ -27,20 +27,28 @@ Captures réalisées avec des données d'exemple.
 - Lecture des factures par photo (optionnelle, avec votre propre clé IA)
 - Visite guidée au premier lancement, relançable depuis À propos
 - Code PIN et empreinte, blocage des captures d'écran
-- Sauvegarde et export CSV
+- Sauvegarde automatique chaque jour dans le dossier de votre choix, export et restauration, export CSV
 - En français, anglais, swahili, espagnol et portugais
 
 Vos données restent sur votre téléphone. Aucun compte n'est demandé. [Politique de confidentialité](https://nininahazwe04.github.io/kazoza-privacy/)
 
 ## Installer
 
-1. Téléchargez `Kazoza-1.0.4.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
+1. Téléchargez `Kazoza-1.0.5.apk` depuis la page [Releases](../../releases/latest) sur votre téléphone.
 2. Ouvrez le fichier. Android demande d'autoriser l'installation depuis votre navigateur ou votre gestionnaire de fichiers : acceptez pour cette source.
 3. Installez, puis ouvrez Kazoza.
 
 Android 8 ou plus récent.
 
 Pour vérifier le fichier, son empreinte SHA-256 est indiquée dans les notes de chaque version.
+
+## Tutoriel vidéo : sauvegarder vos données
+
+Avant d'installer Kazoza depuis Google Play à la place de la version téléchargée ici, sauvegardez vos données puis restaurez-les dans la nouvelle app. La vidéo montre comment faire.
+
+[![Sauvegarder vos données Kazoza (vidéo YouTube)](https://img.youtube.com/vi/VyqsJ0LcjyY/hqdefault.jpg)](https://youtube.com/shorts/VyqsJ0LcjyY)
+
+[Voir la vidéo sur YouTube](https://youtube.com/shorts/VyqsJ0LcjyY)
 
 ## Soutenir le projet
 
@@ -57,6 +65,8 @@ Une question ou un problème : ouvrez une [issue](../../issues) ou écrivez à n
 Kazoza is a personal wallet for Android: track spending, income and debts, follow budgets and savings goals, and see where your money goes. Built for Burundi (FBu), works with other currencies. Available in English, French, Swahili, Spanish and Portuguese.
 
 Your data stays on your phone, no account needed. **[Download the latest APK](../../releases/latest)** — Android 8 or later.
+
+Video tutorial (in French): [how to back up your data](https://youtube.com/shorts/VyqsJ0LcjyY) before installing Kazoza from Google Play.
 
 ### Screenshots (English)
 
